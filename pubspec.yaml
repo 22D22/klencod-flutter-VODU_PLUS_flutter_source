@@ -1,0 +1,30 @@
+name: vodu_plus
+description: VODU+ premium streaming client for Android.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  dio: ^5.7.0
+  cached_network_image: ^3.4.1
+  google_fonts: ^6.2.1
+  video_player: ^2.9.2
+  shared_preferences: ^2.3.3
+  flutter_secure_storage: ^9.2.2
+  shimmer: ^3.0.0
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/branding/vodu_mark.png
